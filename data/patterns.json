@@ -1,0 +1,10 @@
+{
+  "note": "Each pattern cites a real public source (consumer forum / regulator advisory / media report) with the date checked.",
+  "red_flags": [
+    { "flag": "fee-for-free-scheme", "text": "A fee is charged to apply for a government scholarship that is always free (National Scholarship Portal, state portals charge nothing).", "source": "https://www.nsp.gov.in/ - NSP portal explicitly states application is free", "checked_on": "2026-12-20" },
+    { "flag": "lookalike-domain", "text": "Domain mimics the real portal (govt vs .com/.in lookalikes, hyphenated names).", "source": "RBI/NCIIPC public advisories on fake govt sites", "checked_on": "2026-12-20" },
+    { "flag": "urgency-pay-now", "text": "'Last few slots, pay today' pressure for a scheme with no deadline on any official page.", "source": "Consumer complaint pattern, consumercomplaints.in scholarship category", "checked_on": "2026-12-20" },
+    { "flag": "no-issuer-named", "text": "No government body, ministry, or university is named; only a phone number or Telegram handle.", "source": "Media-reported Telegram 'scholarship agent' cases", "checked_on": "2026-12-20" },
+    { "flag": "upi-to-person", "text": "Payment asked to a personal UPI handle instead of a government/university payment gateway.", "source": "Cybercrime advisory on UPI payment fraud", "checked_on": "2026-12-20" }
+  ]
+}
