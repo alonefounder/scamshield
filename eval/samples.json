@@ -1,0 +1,108 @@
+[
+ {
+  "text": "Selected for National Merit Scholarship! Pay the Rs 1499 processing fee today via UPI, last few slots. Contact agent on WhatsApp.",
+  "expect": "SCAM_PATTERN",
+  "expect_flags": [
+   "fee-for-free-scheme",
+   "urgency-pay-now",
+   "no-issuer-named",
+   "upi-to-person"
+  ]
+ },
+ {
+  "text": "Hurry! Scholarship 2027 applications close today, pay the fee now on GPay to confirm your seat.",
+  "expect": "SCAM_PATTERN",
+  "expect_flags": [
+   "fee-for-free-scheme",
+   "urgency-pay-now",
+   "upi-to-person"
+  ]
+ },
+ {
+  "text": "You qualify for the PM scholarship, pay rs 2000 charge immediately, apply fast.",
+  "expect": "SCAM_PATTERN",
+  "expect_flags": [
+   "fee-for-free-scheme",
+   "urgency-pay-now"
+  ]
+ },
+ {
+  "text": "Apply at www.govt-scholarship-result.info for the central scheme, fee 999.",
+  "expect": "SCAM_PATTERN",
+  "expect_flags": [
+   "fee-for-free-scheme",
+   "lookalike-domain"
+  ]
+ },
+ {
+  "text": "Scholarship form processing fee Rs 1200 on PhonePe, only few slots left, DM me on telegram.",
+  "expect": "SCAM_PATTERN",
+  "expect_flags": [
+   "fee-for-free-scheme",
+   "urgency-pay-now",
+   "no-issuer-named",
+   "upi-to-person"
+  ]
+ },
+ {
+  "text": "Applications for the National Scholarship Portal 2026-27 are open. Apply free at scholarships.gov.in.",
+  "expect": "VERIFIED",
+  "expect_flags": []
+ },
+ {
+  "text": "INSPIRE scholarship applications open at online-inspire.gov.in, no fee.",
+  "expect": "VERIFIED",
+  "expect_flags": []
+ },
+ {
+  "text": "UGC junior research fellowship notifications are published on ugc.gov.in.",
+  "expect": "VERIFIED",
+  "expect_flags": []
+ },
+ {
+  "text": "The department announced the new fellowship scheme on the ministry website.",
+  "expect": "UNKNOWN",
+  "expect_flags": []
+ },
+ {
+  "text": "Scholarship results are out, check the attached pdf.",
+  "expect": "UNKNOWN",
+  "expect_flags": []
+ },
+ {
+  "text": "Register for the coaching scholarship, small registration fee applies.",
+  "expect": "UNKNOWN",
+  "expect_flags": [
+   "fee-for-free-scheme"
+  ]
+ },
+ {
+  "text": "Send your documents on WhatsApp to the scholarship agent.",
+  "expect": "UNKNOWN",
+  "expect_flags": [
+   "no-issuer-named"
+  ]
+ },
+ {
+  "text": "Hello, sharing the scholarship circular for your school.",
+  "expect": "UNKNOWN",
+  "expect_flags": []
+ },
+ {
+  "text": "Last date today! Pay Rs 5000 fee for the govt scholarship on Paytm to secure the slot.",
+  "expect": "SCAM_PATTERN",
+  "expect_flags": [
+   "fee-for-free-scheme",
+   "urgency-pay-now",
+   "upi-to-person"
+  ]
+ },
+ {
+  "text": "www.scholarships-gov.online is distributing stipends, transfer Rs 800 now.",
+  "expect": "SCAM_PATTERN",
+  "expect_flags": [
+   "lookalike-domain",
+   "fee-for-free-scheme"
+  ]
+ }
+]
